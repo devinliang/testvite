@@ -1,16 +1,163 @@
 <!doctype html>
-<html lang="en">
+<html lang="zh-Hant">
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Bootstrap w/ Vite</title>
+    <meta name="theme-color" content="#f7f5ef">
+    <meta name="description" content="從千本鳥居到嵐山竹林，跟著京都散步指南，收藏古都值得慢慢走訪的風景。">
+    <title>京都散步指南 — 把古都風景，收進旅程裡</title>
     <script type="module" src="./js/main.js"></script>
 </head>
 
 <body>
-    <div class="container py-4 px-3 mx-auto">
-        <h1>Hello, Bootstrap and Vite!</h1>
-        <button class="btn btn-primary">Primary button</button>
-    </div>
+    <header class="site-header">
+        <nav class="navbar navbar-expand-lg container" aria-label="主要導覽">
+            <a class="navbar-brand brand" href="#home" aria-label="京都散步指南首頁">
+                <span class="brand-mark" aria-hidden="true">京</span>
+                <span>京都散步指南</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#siteNav"
+                aria-controls="siteNav" aria-expanded="false" aria-label="切換導覽選單">
+                <span class="menu-icon" aria-hidden="true"><span></span><span></span></span>
+            </button>
+            <div class="collapse navbar-collapse" id="siteNav">
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+                    <li class="nav-item"><a class="nav-link" href="#places">精選景點</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#guide">旅行提案</a></li>
+                    <li class="nav-item"><a class="nav-link nav-link-cta" href="#places">開始探索 <span aria-hidden="true">↗</span></a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main id="home">
+        <section class="hero container">
+            <div class="hero-copy">
+                <p class="eyebrow"><span class="eyebrow-line"></span> A SLOW JOURNEY IN KYOTO</p>
+                <h1>把古都風景，<br><span>收進旅程裡。</span></h1>
+                <p class="hero-description">沿著石板路散步，穿過鳥居與竹林。京都的美，不只在目的地，也在每一次慢下來的途中。</p>
+                <a class="text-link" href="#places">探索京都必訪景點 <span aria-hidden="true">↓</span></a>
+                <div class="hero-note">
+                    <span class="note-number">01</span>
+                    <span>一座適合慢慢走、細細看的城市</span>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <img
+                    src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&amp;fit=crop&amp;w=1500&amp;q=85"
+                    alt="京都傳統街道與木造町家"
+                    fetchpriority="high">
+                <div class="image-caption">
+                    <span class="caption-dot"></span>
+                    <span>京都・東山</span>
+                </div>
+                <span class="vertical-caption" aria-hidden="true">古都の記憶 · KYOTO</span>
+            </div>
+            <div class="hero-stamp" aria-hidden="true"><span>KYOTO</span><strong>京都</strong><span>日本・關西</span></div>
+        </section>
+
+        <section class="places-section" id="places">
+            <div class="container">
+                <div class="section-heading">
+                    <div>
+                        <p class="eyebrow"><span class="eyebrow-line"></span> PLACES TO REMEMBER</p>
+                        <h2>京都，從這些風景開始。</h2>
+                    </div>
+                    <p class="section-intro">千年古都藏著各種不同的表情。挑一處喜歡的風景，為旅程留一點空白。</p>
+                </div>
+
+                <div class="places-grid">
+                    <article class="place-card place-card-featured">
+                        <a class="place-image" href="#guide" aria-label="了解伏見稻荷大社">
+                            <img src="https://images.unsplash.com/photo-1478436127897-769e1b3f0f36?auto=format&amp;fit=crop&amp;w=1100&amp;q=85"
+                                alt="沿山而上的朱紅色鳥居隧道" loading="lazy">
+                            <span class="image-index">01 / 04</span>
+                        </a>
+                        <div class="place-info">
+                            <div><p class="place-category">神社・信仰</p><h3>伏見稻荷大社</h3></div>
+                            <span class="place-arrow" aria-hidden="true">↗</span>
+                            <p class="place-description">沿著綿延山間的千本鳥居拾級而上，在層層朱紅之間，感受京都靜謐而深遠的信仰風景。</p>
+                        </div>
+                    </article>
+
+                    <article class="place-card">
+                        <a class="place-image" href="#guide" aria-label="了解清水寺">
+                            <img src="https://images.unsplash.com/photo-1528360983277-13d401cdc186?auto=format&amp;fit=crop&amp;w=900&amp;q=85"
+                                alt="京都古街上的日式木造建築" loading="lazy">
+                            <span class="image-index">02 / 04</span>
+                        </a>
+                        <div class="place-info">
+                            <div><p class="place-category">寺院・古都</p><h3>清水寺</h3></div>
+                            <span class="place-arrow" aria-hidden="true">↗</span>
+                            <p class="place-description">漫步音羽山，登上清水舞台遠望京都街景，再沿著二年坂、三年坂走進東山老街。</p>
+                        </div>
+                    </article>
+
+                    <article class="place-card">
+                        <a class="place-image" href="#guide" aria-label="了解嵐山竹林">
+                            <img src="https://images.unsplash.com/photo-1513407030348-c983a97b98d8?auto=format&amp;fit=crop&amp;w=900&amp;q=85"
+                                alt="高聳竹林間的小徑" loading="lazy">
+                            <span class="image-index">03 / 04</span>
+                        </a>
+                        <div class="place-info">
+                            <div><p class="place-category">自然・散策</p><h3>嵐山竹林</h3></div>
+                            <span class="place-arrow" aria-hidden="true">↗</span>
+                            <p class="place-description">走進高聳的竹林小徑，聽風穿過竹葉的聲音。沿途也能探訪渡月橋與周邊寺院。</p>
+                        </div>
+                    </article>
+
+                    <article class="place-card place-card-wide">
+                        <a class="place-image" href="#guide" aria-label="了解金閣寺">
+                            <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&amp;fit=crop&amp;w=1100&amp;q=85"
+                                alt="倒映在水面的京都古建築" loading="lazy">
+                            <span class="image-index">04 / 04</span>
+                        </a>
+                        <div class="place-info">
+                            <div><p class="place-category">庭園・建築</p><h3>金閣寺</h3></div>
+                            <span class="place-arrow" aria-hidden="true">↗</span>
+                            <p class="place-description">金色舍利殿映照鏡湖池，四季景色各有韻味，是京都最令人難忘的經典畫面之一。</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="guide-section" id="guide">
+            <div class="container guide-layout">
+                <div class="guide-heading">
+                    <p class="eyebrow"><span class="eyebrow-line"></span> MAKE IT YOURS</p>
+                    <h2>留一點時間，<br>遇見自己的京都。</h2>
+                    <p>不用把每個景點排得太滿。挑一個街區，走走看看，讓旅途保留剛剛好的從容。</p>
+                    <a class="text-link" href="#home">回到頁首 <span aria-hidden="true">↑</span></a>
+                </div>
+                <div class="guide-list">
+                    <article class="guide-item">
+                        <span class="guide-number">01</span>
+                        <div><h3>清晨，從鳥居開始</h3><p>早些前往伏見稻荷大社，趁人潮尚少，沿著山徑感受晨光與朱紅鳥居。</p></div>
+                        <span class="guide-time">上午</span>
+                    </article>
+                    <article class="guide-item">
+                        <span class="guide-number">02</span>
+                        <div><h3>午後，散步東山街巷</h3><p>從清水寺走向二年坂、三年坂，在老街的坡道與町家之間放慢腳步。</p></div>
+                        <span class="guide-time">午後</span>
+                    </article>
+                    <article class="guide-item">
+                        <span class="guide-number">03</span>
+                        <div><h3>傍晚，感受京都日常</h3><p>到祇園一帶漫步，欣賞花見小路周邊保存的傳統街景，記得尊重當地居民。</p></div>
+                        <span class="guide-time">黃昏</span>
+                    </article>
+                    <p class="guide-footnote"><span aria-hidden="true">✳</span> 景點參觀資訊可能依季節調整，出發前請查看官方公告。</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <a class="brand footer-brand" href="#home"><span class="brand-mark" aria-hidden="true">京</span><span>京都散步指南</span></a>
+            <p>願每一段旅程，都有值得回味的風景。</p>
+            <span class="footer-copy">A LITTLE GUIDE TO KYOTO · 2025</span>
+        </div>
+    </footer>
 </body>
 </html>
