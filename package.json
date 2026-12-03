@@ -1,0 +1,20 @@
+{
+  "name": "testvite",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "devDependencies": {
+    "sass": "^1.108.2",
+    "vite": "^8.4.1"
+  },
+  "dependencies": {
+    "bootstrap": "^6.0.0-alpha.2"
+  }
+}
